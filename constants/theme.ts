@@ -1,0 +1,43 @@
+export const lightTheme = {
+  background: '#F8FAFC',
+  surface: '#FFFFFF',
+  surfaceSecondary: '#F1F5F9',
+  border: '#E2E8F0',
+  primary: '#6C63FF',
+  primaryLight: '#EDE9FE',
+  text: '#1E293B',
+  textSecondary: '#64748B',
+  textMuted: '#94A3B8',
+  danger: '#EF4444',
+  dangerLight: '#FEE2E2',
+  success: '#10B981',
+  successLight: '#D1FAE5',
+  card: '#FFFFFF',
+  tabBar: '#FFFFFF',
+  tabBarBorder: '#E2E8F0',
+  inputBackground: '#F8FAFC',
+  shadow: 'rgba(0,0,0,0.08)',
+};
+
+export const darkTheme = {
+  background: '#0F172A',
+  surface: '#1E293B',
+  surfaceSecondary: '#334155',
+  border: '#334155',
+  primary: '#818CF8',
+  primaryLight: '#312E81',
+  text: '#F1F5F9',
+  textSecondary: '#94A3B8',
+  textMuted: '#64748B',
+  danger: '#F87171',
+  dangerLight: '#450A0A',
+  success: '#34D399',
+  successLight: '#064E3B',
+  card: '#1E293B',
+  tabBar: '#1E293B',
+  tabBarBorder: '#334155',
+  inputBackground: '#334155',
+  shadow: 'rgba(0,0,0,0.3)',
+};
+
+export type Theme = typeof lightTheme;
